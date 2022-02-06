@@ -2,6 +2,10 @@
 
 **https://appsilon.com/how-to-start-a-career-as-an-r-shiny-developer/**
 
+## (Excellent to learn all kind of work from Appsilon)
+
+**https://appsilon.com/tag/tutorials/**
+
 https://developer.microsoft.com/en-us/fluentui#/styles/web/layout
 
 **Applison Videos**
