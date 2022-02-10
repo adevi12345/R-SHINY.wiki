@@ -19,6 +19,13 @@ https://developer.microsoft.com/en-us/fluentui#/styles/web/layout
 
 https://appsilon.com/open-source-overview/
 
+## Data validator
+
+**https://appsilon.com/data-validation-with-data-validator-an-open-source-package-from-appsilon/**
+
+## Plumber package exercise
+
+https://www.rplumber.io/
 
 https://appsilon.com/shiny-fluent-tutorial/
 
