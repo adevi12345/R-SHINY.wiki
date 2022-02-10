@@ -31,6 +31,10 @@ https://appsilon.com/shiny-fluent-tutorial/
 
 https://appsilon.com/5-great-shiny-dashboards/
 
+# Shiny worker
+
+**https://appsilon.com/shiny-worker-package/**
+
 ### Books
 
 https://engineering-shiny.org/optimizing-shiny-code.html
